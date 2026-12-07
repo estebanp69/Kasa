@@ -1,22 +1,34 @@
-import { Link } from "react-router-dom";
+
+import { NavLink } from "react-router-dom";
 import "../styles/Header.scss";
 import logo from "../assets/logo.png";
 
 function Header() {
   return (
     <header className="header" aria-label="Kasa, retour à l'accueil">
-      <Link to="/">
-        <img src={logo} alt=""/>
-      </Link>
+      <NavLink to="/">
+        <img src={logo} alt="Kasa" />
+      </NavLink>
 
       <nav className="header__nav">
-        <Link to="/" className="header__nav-link active">
+        <NavLink
+          to="/"
+          end
+          className={({ isActive }) =>
+            isActive ? "header__nav-link active" : "header__nav-link"
+          }
+        >
           Accueil
-        </Link>
+        </NavLink>
 
-        <Link to="/about" className="header__nav-link">
-          A Propos
-        </Link>
+        <NavLink
+          to="/about"
+          className={({ isActive }) =>
+            isActive ? "header__nav-link active" : "header__nav-link"
+          }
+        >
+          À Propos
+        </NavLink>
       </nav>
     </header>
   );

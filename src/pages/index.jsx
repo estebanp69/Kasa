@@ -1,8 +1,9 @@
-import Banner from "./Banner";
-import Card from "./Card";
+import Banner from "../components/Banner";
+import Card from "../components/Card";
 import "../styles/index.scss";
 
 function Index() {
+    /// Ecrire les fonctions qui vont chercher les données.
   return (
     <>
       <Banner

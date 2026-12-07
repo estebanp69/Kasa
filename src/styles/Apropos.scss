@@ -1,0 +1,127 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;750;800;900&display=swap');
+
+.apropos {
+  width: 100%;
+  margin-bottom: 19px;
+  font-family: 'Montserrat', sans-serif;
+
+  &__header {
+    width: 100%;
+    min-height: 35px;
+    padding: 5px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff6060;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 750;
+    text-align: left;
+    cursor: pointer;
+
+    span:first-child {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 750;
+    }
+  }
+
+  &__arrow {
+    width: 11px;
+    height: 11px;
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    transform: rotate(45deg);
+    transition: transform 0.4s ease;
+    flex-shrink: 0;
+    margin-right: 3px;
+    position: relative;
+    top: 2px;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 0.5s ease-in-out,
+      opacity 0.4s ease-in-out;
+    background-color: #f6f6f6;
+    border-radius: 0 0 5px 5px;
+  }
+
+  &__content-inner {
+    min-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    color: black;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    transform: translateY(-8px);
+    transition:
+      padding 0.5s ease-in-out,
+      transform 0.5s ease-in-out;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &.open {
+    .apropos__arrow {
+      transform: rotate(225deg);
+      top: -2px;
+    }
+
+    .apropos__content {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+
+    .apropos__content-inner {
+      padding: 15px;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .apropos {
+    &__header {
+      font-size: 15px;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .apropos {
+    margin-bottom: 20px;
+
+    &__header {
+      min-height: 30px;
+      padding: 5px 10px;
+      font-size: 13px;
+    }
+
+    &__arrow {
+      width: 9px;
+      height: 9px;
+    }
+
+    &__content-inner {
+      font-size: 12px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apropos__arrow,
+  .apropos__content,
+  .apropos__content-inner {
+    transition: none;
+  }
+}

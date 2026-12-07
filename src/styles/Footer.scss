@@ -1,10 +1,19 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');
 
+// Variables
+$font-principale: 'Montserrat', sans-serif;
+$couleur-fond: black;
+$couleur-texte: white;
+$taille-texte: 20px;
+
+// Footer
 .footer {
-  background-color: black;
-  color: white;
+  background-color: $couleur-fond;
+  color: $couleur-texte;
   width: 100%;
   min-height: 150px;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -12,17 +21,67 @@
   text-align: center;
 
   img {
-    width: 10%;
-    padding: 30px 50px 40px;
+    width: 120px;
+    height: auto;
+    padding: 0;
+    margin: 40px 0 25px;
   }
 
   p {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 143%;
-  letter-spacing: 0;
-  text-align: right;
-  vertical-align: bottom;
+    font-family: $font-principale;
+    font-weight: 500;
+    font-size: $taille-texte;
+    line-height: 1.4;
+    text-align: center;
+    margin: 0 0 30px;
+  }
+}
+
+// Tablette
+@media (max-width: 1024px) {
+  .footer {
+    min-height: 140px;
+
+    img {
+      width: 110px;
+      margin: 35px 0 20px;
+    }
+
+    p {
+      font-size: 17px;
+      margin-bottom: 25px;
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 600px) {
+  .footer {
+    min-height: 180px;
+
+    img {
+      width: 100px;
+      margin: 40px 0 20px;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 1.5;
+      margin: 0 15px 25px;
+    }
+  }
+}
+
+// Très petits mobiles
+@media (max-width: 350px) {
+  .footer {
+    img {
+      width: 85px;
+      margin-top: 30px;
+    }
+
+    p {
+      font-size: 11px;
+    }
   }
 }
