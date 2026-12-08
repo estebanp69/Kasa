@@ -1,12 +1,13 @@
 import Apropos from "../components/Collapse";
+import Banner from "../components/Banner";
 import "../styles/About.scss";
 import section1 from "../assets/section1.jpg";
 
 function About() {
   return (
-    <div className="about">
-    
-      <img className="section1" src={section1} alt="Paysage de vallée de montagne"/>
+    <div className="home">
+
+      <Banner image={section1} />
 
       <div className="about__collapses">
 
@@ -27,7 +28,6 @@ function About() {
         </Apropos>
 
       </div>
-
     </div>
   );
 }
