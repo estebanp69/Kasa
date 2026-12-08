@@ -1,14 +1,59 @@
+$color-text: white;
+$color-overlay: rgba(black, 0.3);
+$breakpoint-mobile: 768px;
+
+@mixin mobile {
+  @media screen and (max-width: $breakpoint-mobile) {
+    @content;
+  }
+}
+
 .banner {
-  height: 250px;
-  background-size: cover;
-  background-position: center;
+  position: relative;
   display: flex;
-  align-items: center;
   justify-content: center;
-  color: white;
+  align-items: center;
+  box-sizing: border-box;
+  width: calc(100% - 200px);
+  max-width: 1240px;
+  height: 223px;
+  margin: 0 auto;
+  border-radius: 25px;
+  overflow: hidden;
+  color: $color-text;
+
+  background: {
+    size: cover;
+    position: center;
+    repeat: no-repeat;
+  }
+
+  &-overlay {
+    position: absolute;
+    inset: 0;
+    background: $color-overlay;
+  }
 
   h1 {
-    font-size: 36px;
-    text-shadow: 2px 2px 5px black;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font: {
+      size: 48px;
+      weight: 500;
+    }
+  }
+
+  @include mobile {
+    justify-content: flex-start;
+    width: calc(100% - 40px);
+    height: 111px;
+    padding: 0 16px;
+    border-radius: 10px;
+
+    h1 {
+      max-width: 260px;
+      font-size: 24px;
+    }
   }
 }

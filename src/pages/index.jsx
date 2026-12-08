@@ -1,17 +1,24 @@
 import Banner from "../components/Banner";
 import Card from "../components/Card";
+import logements from "../data/data.json";
 import "../styles/index.scss";
 
-function Index() {
-    /// Ecrire les fonctions qui vont chercher les données.
+function Home() {
   return (
-    <>
-      <Banner
-        title="Bienvenue sur notre site"
-        image="/images/banner.jpg"
-      />
-    </>
+    <div className="home">
+      <Banner title="Chez vous, partout et ailleurs" />
+
+      <section className="cards-container">
+        {logements.map((logement) => (
+          <Card
+            key={logement.id}
+            title={logement.title}
+            image={logement.cover}
+          />
+        ))}
+      </section>
+    </div>
   );
 }
 
-export default Index;
+export default Home;
