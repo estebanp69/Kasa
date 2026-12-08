@@ -1,6 +1,5 @@
-
 import { useState } from "react";
-import "../styles/Apropos.scss";
+import "../styles/Collapse.scss";
 
 function Apropos({ title, children }) {
   const [isOpen, setIsOpen] = useState(false);

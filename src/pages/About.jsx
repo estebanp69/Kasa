@@ -1,4 +1,4 @@
-import Apropos from "../components/Apropos";
+import Apropos from "../components/Collapse";
 import "../styles/About.scss";
 import section1 from "../assets/section1.jpg";
 

@@ -1,5 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap");
 
+body {
+  max-width: 1440px;
+  margin: auto !important;
+}
+
 $color-primary: #ff6060;
 $color-gray: #f6f6f6;
 $breakpoint-mobile: 768px;

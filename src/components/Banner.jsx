@@ -2,7 +2,6 @@ import "../styles/Banner.scss";
 import background from "../assets/background.png";
 
 function Banner({ title }) {
-  console.log(background);
   return (
     <section
       className="banner"

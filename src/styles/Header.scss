@@ -12,16 +12,12 @@ $couleur-texte: black;
   box-sizing: border-box;
 }
 
-body {
-  margin: 0;
-}
-
 // Header
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 30px 100px 20px;
+  padding: 30px 40px 20px;
   width: 100%;
 
   img {
