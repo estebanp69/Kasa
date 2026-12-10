@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import "../styles/Collapse.scss";
 
@@ -6,24 +7,25 @@ function Apropos({ title, children }) {
 
   return (
     <div className={`apropos ${isOpen ? "open" : ""}`}>
-
-      <button
-        className="apropos__header"
-        onClick={() => setIsOpen(!isOpen)}
-        aria-expanded={isOpen}
-        type="button"
-      >
+      <div className="apropos__header">
         <span>{title}</span>
 
-        <span className="apropos__arrow"></span>
-      </button>
+        <button
+          className="apropos__arrow"
+          type="button"
+          onClick={() => setIsOpen((previous) => !previous)}
+          aria-expanded={isOpen}
+          aria-label={isOpen ? "Fermer" : "Ouvrir"}
+        >
+          <span></span>
+        </button>
+      </div>
 
       <div className="apropos__content">
         <div className="apropos__content-inner">
           {children}
         </div>
       </div>
-
     </div>
   );
 }

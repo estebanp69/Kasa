@@ -1,4 +1,3 @@
-
 import { NavLink } from "react-router-dom";
 import "../styles/Header.scss";
 import logo from "../assets/logo.png";
