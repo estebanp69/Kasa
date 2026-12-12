@@ -1,4 +1,3 @@
-
 import { useParams, Navigate } from "react-router-dom";
 import logements from "../data/data.json";
 import Slideshow from "../components/Slideshow";
@@ -11,7 +10,7 @@ function Details() {
   const logement = logements.find((item) => item.id === id);
 
   if (!logement) {
-    return <Navigate to="*" replace />;
+    return <Navigate to="/error" replace />;
   }
 
   // Récupération et conversion de la note JSON
