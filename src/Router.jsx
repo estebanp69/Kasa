@@ -2,8 +2,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import App from "./App";
 import Index from "./pages/Home";
 import About from "./pages/About";
-import Error from "./pages/Error";
-import Details from "./pages/Details";
+import Error from "./pages/error";
+import Details from "./pages/details";
 import ScrollToTop from "./components/ScrollToTop";
 
 function Router() {

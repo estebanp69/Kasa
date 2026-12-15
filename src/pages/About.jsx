@@ -16,15 +16,15 @@ function About() {
         </Apropos>
 
         <Apropos title="Respect">
-          <p>Le respect est une valeur essentielle de Kasa.</p>
+          <p>La bienveillance fait partie des valeurs fondatrices de Kasa. Tout comportement discriminatoire ou de perturbation du voisinage entraînera une exclusion de notre plateforme.</p>
         </Apropos>
 
         <Apropos title="Service">
-          <p>Kasa propose un service de qualité.</p>
+          <p>La qualité du service est au cœur de notre engagement chez Kasa. Nous veillons à ce que chaque interaction, que ce soit avec nos hôtes ou nos locataires, soit empreinte de respect et de bienveillance.</p>
         </Apropos>
 
         <Apropos title="Sécurité">
-          <p>La sécurité de nos utilisateurs est une priorité.</p>
+          <p>La sécurité est la priorité de Kasa. Aussi bien pour nos hôtes que pour les voyageurs, chaque logement correspond aux critères de sécurité établis par nos services. En laissant une note aussi bien à l'hôte qu'au locataire, cela permet à nos équipes de vérifier que les standards sont bien respectés. Nous organisons également des ateliers sur la sécurité domestique pour nos hôtes.</p>
         </Apropos>
 
       </div>

@@ -26,3 +26,9 @@ main {
 .footer {
   margin-top: auto;
 }
+
+@media screen and (max-width: 768px) {
+  main {
+    margin: 0 15px;
+  }
+}
